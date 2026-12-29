@@ -1,10 +1,16 @@
 # atlas-095-virtualanalog
 
-SocaLabs subtractive virtual analog synth
+**Twin ramp** · Blend pulse, saw and triangle waves.
+
+![Atlas 095 Twin ramp CLAP editor with Shape, Drift, Cutoff and Resonance controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [FigBug/VirtualAnalog](https://github.com/FigBug/VirtualAnalog) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — SocaLabs subtractive virtual analog synth
 
 ## Download (Linux & macOS CLAP)
 
